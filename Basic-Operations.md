@@ -1,6 +1,8 @@
 #  Basic Operations
 
-This page covers basic XCSL operations that can be performed on data.  The definitions for these operations are always included with a standard XCS installation.
+This page covers basic XCSL operations that can be performed on data.  The definitions for these operations are always included with a standard XCS installation.  
+
+Each feature will be demonstrated using XCSL literal values, but in practice named constants/functions can be used in place of literals.
 
 ***
 
@@ -9,98 +11,49 @@ This page covers basic XCSL operations that can be performed on data.  The defin
 * [Arithmetic](#integer-arithmetic)
 * [Bitwise Operators](#bitwise-operations)
 * [Logical Operators](#logical-operations)
-* Character/String Operations
-* List Operations
+* [String Operations](#list-and-string-operations)
 
 ***
 
 ### Arithmetic
 
-For the sake of consistency/usability, all literal arithmetic will result in the value: `8`
+For the purpose of demonstration, all literal arithmetic will result in the value: `8`
 
-##### Addition
-
-Literals<br>
+###### Addition
 `4 + 4`
 
-Variables<br>
-`x + y`
-
-##### Subtraction
-
-Literals<br>
+###### Subtraction
 `11 - 3`
 
-Variables<br>
-`x - y`
-
-##### Multiplication
-
-Literals<br>
+###### Multiplication
 `4 * 2`
 
-Variables<br>
-`x * y`
-
-##### Division (Quotient)
-
-Literals<br>
+###### Division (Quotient)
 `16 / 2`
 
-Variables<br>
-`x / y`
-
-##### Division (Remainder)
-
-Literals <br>
+###### Division (Remainder)
 `17 % 9`
-
-Variables<br>
-`x % y`
 
 ***
 
 ### Bitwise Operations
 
-##### Shift Bits Left
+For the purpose of demonstration, all bitwise arithmetic will result in the value: `8`
 
-Literals<br>
+###### Shift Bits Left
 `1 << 3`
 
-Variables<br>
-`x << y`
-
-##### Shift Bits Right
-
-Literals <br> 
+###### Shift Bits Right
 `16 >> 1`
 
-Variables<br>
-`x >> y`
-
-##### Bitwise And
-
-Literals<br>
+###### Bitwise And
 `15 & 8`
 
-Variables<br>
-`x & y`
-
-##### Bitwise Or
-
-Literals<br>
+###### Bitwise Or
 `8 | 0`
 
-Variables<br>
-`x | y`
-
-##### Bitwise Exclusive Or (Xor)
-
-Literals<br>
+###### Bitwise Exclusive Or (Xor)
 `15 ^ 7`
-
-Variables<br>
-`x ^ y`
 
 ***
 
@@ -108,75 +61,48 @@ Variables<br>
 
 Logical operations always result in `True` or `False`. For demonstration purposes, the result of all literal operations will be `True`.
 
-##### Logical And
-
-Literals<br>
+###### Logical And
 `True && True`
 
-Variables<br>
-`x && y`
-
-##### Logical Or
-
-Literals<br>
+###### Logical Or
 `True || False`
 
-Variables<br>
-`x || y`
-
-##### Logical Xor
-
-Literals<br>
+###### Logical Xor
 `False ^^ True`
 
-Variables<br>
-`x ^^ y`
-
-##### Less Than
-
-Literals<br>
+###### Less Than
 `3 < 5`
 
-Variables<br>
-`x < y`
-
-##### Less Than or Equal To
-
-Literals<br>
+###### Less Than or Equal To
 `5 <= 5`
 
-Variables<br>
-`x <= y`
-
-##### Greater Than
-
-Literals<br>
+###### Greater Than
 `7 > 5`
 
-Variables<br>
-`x > y`
-
-##### Greater Than or Equal To
-
-Literals <br>
+###### Greater Than or Equal To
 `6 >= 6`
 
-Variables<br>
-`x >= y`
+###### Equal To
 
-##### Equal To
-
-Literals <br>
 ``False == False``<br>
 `1 == 1`
 
-Variables<br>
-`x == y`
 
-##### Not Equal To
-
-Literals <br>
+###### Not Equal To
 `True != False`<br>
 `1 != 2`
 
-Variables <br>
+***
+
+### List and String Operations
+
+For purpose of demonstration, each string operation will result in "Hello User!".
+
+###### Construction
+`'H' : "ello User!"`
+
+###### Concatenation
+`"Hello " ++ "User!"`
+
+
+***
