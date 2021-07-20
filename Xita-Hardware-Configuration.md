@@ -2,7 +2,7 @@
 
 ### Xita Memory Map (Raspberry Pi 3+)
 
-Below find the current official memory table for Xita Assembly Framework
+Below find an example Memory Map as defined for Raspberry Pi 3 (and 3B, 3B+).
 
 |   Address  | Purpose |
 | ---------- | ------- |
