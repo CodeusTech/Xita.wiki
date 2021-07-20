@@ -64,4 +64,3 @@ If more than one parameter needs to be decoded, they are serialized into x16 acc
 | x28 | ADR25 | Holds Arbitrary Data/Pointer (#25)  |
 | x29 | ADR26 | Holds Arbitrary Data/Pointer (#26)  |
 | x30 | ADR27 | Holds Arbitrary Data/Pointer (#27)  |
-| --- | ----- | ----------------------------------- |
