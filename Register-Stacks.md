@@ -4,7 +4,9 @@ Xita's core internal structure for CPU register management is known as a **Regis
 
 ### Table of Contents
 * [General Overview](#general-overview)
-* [Functional Usage](#functional-usage)
+* [Functional Usage](#usage-description)
+* [Decoding `n` Registers](#decoding-n-registers)
+* [Xita Register Table](#xita-register-table)
 
 ### General Overview
 Each AArch64 stack is 26 wide and includes registers *X0* -- *X30* for general integer computations.  *X14-16* are used as control registers, with X16 used as Xita's **Serialization Register** on ARM chips.
