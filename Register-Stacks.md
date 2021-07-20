@@ -5,7 +5,7 @@ Xita's core internal structure for CPU register management is known as a **Regis
 ### Table of Contents
 * [General Overview](#general-overview)
 * [Functional Usage](#usage-description)
-* [Decoding `n` Registers](#decoding-n-registers)
+* [Decoding `n` Parameters](#decoding-n-parameters)
 * [Xita Register Table](#xita-register-table)
 
 ### General Overview
