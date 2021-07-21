@@ -9,7 +9,9 @@ The primary purpose of a `.chip` file is to list a collection of memory addresse
 ##### Proposed Format/Structure (_Obviously_ subject to change)
 ```haskell
 --  Chip Name (used in terminal options, etc.)
-rpi3 
+rpi3
+--  Set Desired Assembly Language
+arch="AArch64"
 
 --  Desired Memory Mappings and Firmware Interfaces
 GPIO:  0x3F215000 + 0xD4;
@@ -18,5 +20,24 @@ BSC:   0x3F205000 + 0x1C,
        0x3F805000 + 0x1C;
 DMA:   0x3F007000 + 0x1400,
        0x3FE05000 + 0x100;
+SPI:   0x3F204000 + 0x14;
+Timer: 0x3F003000 + 0x18;
+```
+
+### Firmware Drivers
+
+Each chip can have a collection of firmware drivers written in Xita's functional language.  Each firmware driver addresses a unique named Firmware Interface, defined in the loaded `.chip` file.  
+
+Once the firmware driver is defined correctly, it can freely access any memory address within the predefined interface range.  As an example, see the following Driver file:
+
+```haskell
+Firmware "Timer"
+
+--  Legal, because Timer owns the requested address
+let getStatus = 0x3F003000 *-> return
+
+--  Illegal and will throw compiler error
+--  Timer does not own this address for the defined chip
+let getSPIStatus = 0x3F204000 *-> return
 
 ```
