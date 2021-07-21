@@ -31,6 +31,7 @@ Each chip can have a collection of firmware drivers written in Xita's functional
 Once the firmware driver is defined correctly, it can freely access any memory address within the predefined interface range.  As an example, see the following Driver file:
 
 ```haskell
+--  State that this is a Firmware File and matches firmware interfaces on chips named "Timer"
 Firmware "Timer"
 
 --  Legal, because Timer owns the requested address
