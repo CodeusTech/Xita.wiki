@@ -33,6 +33,8 @@ If more than one parameter needs to be decoded, they are serialized into x16 acc
 
 ### Xita Register Table
 
+**The following example table is specifically for ARM 64-bit architecture**
+
 | **ARM Register**  | **Xita Name**  | **Purpose**  |
 | ----------------- | -------------- | ------------ |
 | x0  | ADR1  | Holds Arbitrary Data/Pointer (#1)   |
