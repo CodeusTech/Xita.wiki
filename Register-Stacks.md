@@ -9,7 +9,7 @@ Xita's core internal structure for CPU register management is known as a **Regis
 * [Xita Register Table](#xita-register-table)
     *  [ARMv8 64-bit ("Arm64")](#arm-64-bit-architecture)
     *  [ARMv7 32-bit ("Arm32")](#arm-32-bit-architecture)
-    *  [x86 64-bit ("x86_64")](#)
+    *  [x86 64-bit ("x86_64")](#x86-architecture)
     *  [x86 32-bit ("x86")](#)
 
 ### General Overview
@@ -94,4 +94,25 @@ If more than one parameter needs to be decoded, they are serialized into x16 acc
 | r14 | LR    | Link Register         (ARMv7 Core)  |
 | r15 | PC    | Instruction Pointer   (ARMv7 Core)  |
 
+#### x86 Architecture
 
+**IMPORTANT NOTE:  ** Codeus Tech will never provide support for x86 (32-bit) architecture, because there is very little advantage over Linux to leverage in development.  Although it allows the secure kernel to run on x86 chips, it will almost certainly be much slower in execution than systems like Tails, Qubes, etc.  
+
+| **ARM Register**  | **Xita Name**  | **Purpose**  |
+| ----------------- | -------------- | ------------ |
+| eax | ADR1  | Holds Arbitrary Data/Pointer (#1)   |
+| ebx | ADR2  | Holds Arbitrary Data/Pointer (#2)   |
+| ecx | ADR3  | Holds Arbitrary Data/Pointer (#3)   |
+| edx | ADR4  | Holds Arbitrary Data/Pointer (#4)   |
+| cs  | CS    | Code Segment Register               |
+| ds  | DS    | Data Segment Register               | 
+| es  | ES    | Extra Segment Register #1           |
+| fs  | FS    | Extra Segment Register #2           |
+| gs  | GS    | Extra Segment Register #3           |
+| ss  | SS    | Stack Segment Register              |
+| esi | ADR5  | Holds Arbitrary Data/Pointer (#5)   |
+| edi | ADR6  | Holds Arbitrary Data/Pointer (#6)   |
+| ebp | BP    | Base Address (Bottom of Stack)      |
+| esp | SP    | Stack Pointer (Top of Stack)        |
+| eip | IP    | Instruction Pointer                 |
+| eflags | PC | x86 Runtime "Flags" Register        |
